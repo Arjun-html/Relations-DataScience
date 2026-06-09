@@ -1,0 +1,6 @@
+pandas
+matplotlib
+vaderSentiment
+scikit-learn
+wordcloud
+jsonlines

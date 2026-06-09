@@ -1,0 +1,16 @@
+# Raw chat exports — never commit
+givemebackmyluck_*/
+sharon_*/
+WhatsApp Chat*/
+
+# Generated outputs
+USER1_personality_train.jsonl
+output/
+
+# Local config with real names/paths
+config.py
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
